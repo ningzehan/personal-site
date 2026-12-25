@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>我的个人网站</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f3ee;
+      --ink: #1c1a17;
+      --muted: #5e584f;
+      --card: #fffdf9;
+      --line: #e4ddd2;
+      --accent: #8a4b2f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 72px 24px 96px;
+    }
+    .eyebrow {
+      color: var(--accent);
+      letter-spacing: 0.12em;
+      font-size: 13px;
+      margin: 0 0 12px;
+    }
+    h1 {
+      font-size: 42px;
+      line-height: 1.2;
+      margin: 0 0 16px;
+      font-weight: 650;
+    }
+    .lead {
+      font-size: 18px;
+      color: var(--muted);
+      margin: 0 0 40px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 0 0 8px;
+    }
+    p { margin: 0; color: var(--muted); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">个人网站</p>
+    <h1>你好，我是 Ningzehan</h1>
+    <p class="lead">这里是我的个人主页。下面几段可以改成你自己的介绍。</p>
+
+    <section>
+      <h2>关于我</h2>
+      <p>在这里写一段简单的自我介绍，比如你在做什么、关心什么。</p>
+    </section>
+
+    <section>
+      <h2>项目</h2>
+      <p>在这里列出你想展示的项目或作品。</p>
+    </section>
+
+    <section>
+      <h2>联系我</h2>
+      <p>邮箱：<a href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+  </main>
+</body>
+</html>
