@@ -1,84 +1,123 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="en" data-lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>我的个人网站</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --bg: #f6f3ee;
-      --ink: #1c1a17;
-      --muted: #5e584f;
-      --card: #fffdf9;
-      --line: #e4ddd2;
-      --accent: #8a4b2f;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.7;
-    }
-    main {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 72px 24px 96px;
-    }
-    .eyebrow {
-      color: var(--accent);
-      letter-spacing: 0.12em;
-      font-size: 13px;
-      margin: 0 0 12px;
-    }
-    h1 {
-      font-size: 42px;
-      line-height: 1.2;
-      margin: 0 0 16px;
-      font-weight: 650;
-    }
-    .lead {
-      font-size: 18px;
-      color: var(--muted);
-      margin: 0 0 40px;
-    }
-    section {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 24px 28px;
-      margin-bottom: 16px;
-    }
-    h2 {
-      font-size: 18px;
-      margin: 0 0 8px;
-    }
-    p { margin: 0; color: var(--muted); }
-    a { color: var(--accent); }
-  </style>
+  <title>Ningze Han · NINGZE</title>
+  <meta name="description" content="Portfolio of Ningze Han — creative media researcher, lecturer and music producer." />
+  <meta name="theme-color" content="#050505" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Ma+Shan+Zheng&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/chetwoods.css" />
+  <link rel="icon" href="assets/logo/logo-dark.png" />
 </head>
 <body>
-  <main>
-    <p class="eyebrow">个人网站</p>
-    <h1>你好，我是 Ningzehan</h1>
-    <p class="lead">这里是我的个人主页。下面几段可以改成你自己的介绍。</p>
 
-    <section>
-      <h2>关于我</h2>
-      <p>在这里写一段简单的自我介绍，比如你在做什么、关心什么。</p>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="assets/logo/logo-white.png" alt="NINGZE calligraphy logo" width="35" height="96" />
+      <span class="brand-text">NINGZE<span data-i18n="brand_sub">Portfolio</span></span>
+    </a>
+    <div class="header-tools">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Menu"><span></span></button>
+    </div>
+    <nav class="nav-panel" id="nav-panel" aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page" data-i18n="nav_home">Home</a></li>
+        <li><a href="music.html" data-i18n="nav_music">Music</a></li>
+        <li><a href="photography.html" data-i18n="nav_photo">Photography</a></li>
+        <li><a href="academic.html" data-i18n="nav_academic">Academic</a></li>
+        <li><a href="cv.html" data-i18n="nav_cv">CV</a></li>
+        <li>
+          <div class="lang-toggle" role="group" aria-label="Language">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-orb one" aria-hidden="true"></div>
+      <div class="hero-orb two" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <img class="hero-logo" src="assets/logo/logo-dark.png" alt="" width="266" height="726" />
+        <h1 data-i18n="hero_name">Ningze Han</h1>
+        <p class="tagline" data-i18n="hero_tag">Creative media researcher, lecturer & music producer. Working between scholarship, sound, and image — Hong Kong.</p>
+        <div class="hero-cta">
+          <a class="btn-primary" href="music.html" data-i18n="cta_music">Listen</a>
+          <a class="btn-ghost" href="photography.html" data-i18n="cta_photo">Photography</a>
+          <a class="btn-ghost" href="cv.html" data-i18n="cta_cv">View CV</a>
+        </div>
+      </div>
+      <div class="scroll-hint" data-i18n="scroll">Scroll</div>
     </section>
 
-    <section>
-      <h2>项目</h2>
-      <p>在这里列出你想展示的项目或作品。</p>
+    <section class="section">
+      <div class="wrap intro-grid">
+        <div class="portrait-frame reveal">
+          <img src="assets/portrait/portrait.jpg" alt="Portrait of Ningze Han" width="1199" height="1600" />
+        </div>
+        <div class="intro-copy reveal">
+          <p class="eyebrow" data-i18n="intro_eyebrow">About</p>
+          <h2 data-i18n="intro_title">Artist name NINGZE.</h2>
+          <p data-i18n="intro_p1">Hannah Han (Ningze Han) is a creative media researcher, lecturer, and music producer based in Hong Kong. She is a PhD candidate in Creative Media at City University of Hong Kong; her dissertation has been submitted and is under review, with expected completion in June 2027.</p>
+          <p data-i18n="intro_p2">Her practice-led research focuses on Chinese hip-hop, platform emotional ecology, and transcultural audio circulation. She bridges scholarship and industry training with full-pipeline audio production — documentary scoring, independent releases, and generative AI audio workflows.</p>
+          <ul class="meta-list">
+            <li><strong data-i18n="meta_based">Based in</strong> <span data-i18n="meta_based_v">Hong Kong</span></li>
+            <li><strong data-i18n="meta_email">Email</strong> <a href="mailto:ningzehan@hotmail.com">ningzehan@hotmail.com</a></li>
+            <li><strong data-i18n="meta_web">Web</strong> <a href="https://ningzehan.com">ningzehan.com</a></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <section>
-      <h2>联系我</h2>
-      <p>邮箱：<a href="mailto:you@example.com">you@example.com</a></p>
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <p class="eyebrow reveal" data-i18n="work_eyebrow">Selected work</p>
+        <h2 class="display reveal" data-i18n="work_title">Selected work.</h2>
+        <div class="work-grid" style="margin-top:2.5rem">
+          <a class="work-card reveal" href="music.html">
+            <span class="num">01</span>
+            <h3 data-i18n="work_music_t">Music</h3>
+            <p data-i18n="work_music_d">Label singles, independent scoring, and selected scores — playable on this site.</p>
+          </a>
+          <a class="work-card reveal" href="photography.html">
+            <span class="num">02</span>
+            <h3 data-i18n="work_photo_t">Photography</h3>
+            <p data-i18n="work_photo_d">Dive, Portraits, and For gaga 鲜语 — from the NingzeHan LCC portfolio.</p>
+          </a>
+          <a class="work-card reveal" href="cv.html">
+            <span class="num">03</span>
+            <h3 data-i18n="work_cv_t">CV</h3>
+            <p data-i18n="work_cv_d">Education, teaching, publications, and production credits.</p>
+          </a>
+          <a class="work-card reveal" href="academic.html">
+            <span class="num">04</span>
+            <h3 data-i18n="work_academic_t">Academic</h3>
+            <p data-i18n="work_academic_d">Conference papers and the Dual City exhibition.</p>
+          </a>
+        </div>
+      </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p data-i18n="footer_note">© Ningze Han. All rights reserved.</p>
+      <p><a href="mailto:ningzehan@hotmail.com">ningzehan@hotmail.com</a> · <a href="https://ningzehan.com">ningzehan.com</a></p>
+    </div>
+  </footer>
+  <script src="js/i18n.js"></script>
+  <script src="js/site.js"></script>
+
 </body>
 </html>
